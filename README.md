@@ -216,10 +216,6 @@ The interface distinguishes **Password required**, **Authentication failed**, **
 
 The console remains attached to its chosen endpoint. Redis Cluster consoles accept database **0** only. Commands such as `CONNECT`, `SELECT` and CLI `-c` redirects still execute inside the CLI; they do not inherit application-side address rewriting or redefine an existing terminal's original metadata.
 
-### Image Easter egg
-
-Hold the left mouse button on any of the three illustrations to lift it by its leaves. The natural-sized copy follows the pointer and sways around the grip; the original returns on release, Escape or loss of focus. Normal hover does nothing. Motion respects reduced-motion preferences. This changes no Redis state.
-
 ## Updating an existing installation
 
 Unpack 0.2.0 into a separate source folder. Finish current console work, then run:
